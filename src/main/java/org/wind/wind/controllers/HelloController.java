@@ -1,4 +1,4 @@
-package org.wind.wind;
+package org.wind.wind.controllers;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

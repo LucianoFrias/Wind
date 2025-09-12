@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="768.0" prefWidth="1024.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.wind.wind.controllers.BuildPCController">
+   <children>
+      <Button fx:id="cpuButton" layoutX="24.0" layoutY="90.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="CPU" />
+      <Button fx:id="ramButton" layoutX="24.0" layoutY="170.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="RAM" />
+      <Button fx:id="mbButton" layoutX="24.0" layoutY="130.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="Motherboard" />
+      <Button fx:id="diskButton" layoutX="24.0" layoutY="210.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="Disk" />
+      <Button fx:id="gpuButton" layoutX="24.0" layoutY="250.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="GPU" />
+      <Button fx:id="caseButton" layoutX="24.0" layoutY="290.0" mnemonicParsing="false" onAction="#onClickLeftPanelButton" prefHeight="25.0" prefWidth="117.0" text="Case" />
+      <Label layoutX="31.0" layoutY="36.0" text="Build a PC">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="componentsNameTitle" layoutX="172.0" layoutY="36.0" text="COMPONENT_NAME">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <TableView fx:id="componentTableView" layoutX="172.0" layoutY="95.0" prefHeight="640.0" prefWidth="818.0">
+        <columns>
+          <TableColumn fx:id="componentsModel" prefWidth="417.0" text="Model" />
+          <TableColumn fx:id="componentsManufacturer" prefWidth="400.0" resizable="false" text="Manufacturer" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

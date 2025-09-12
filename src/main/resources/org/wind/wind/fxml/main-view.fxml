@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.wind.wind.controllers.MainViewController">
+   <children>
+      <Button layoutX="106.0" layoutY="127.0" mnemonicParsing="false" onAction="#openBuildPCWindow" text="Build a PC" />
+      <Label layoutX="251.0" layoutY="34.0" text="Welcome to Wind!" />
+      <Label layoutX="231.0" layoutY="70.0" text="Build your PC as you wish!" />
+      <Button layoutX="426.0" layoutY="127.0" mnemonicParsing="false" text="My Saved PCs" />
+      <Button fx:id="exitButton" layoutX="454.0" layoutY="284.0" mnemonicParsing="false" onAction="#closeWindow" text="Exit" />
+      <Button layoutX="98.0" layoutY="284.0" mnemonicParsing="false" text="Report a bug" />
+   </children>
+</AnchorPane>
